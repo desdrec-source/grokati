@@ -2,7 +2,7 @@
 title: Grok Bot plans get 11% more usage and up to 50% more for routines
 description: Staff posts from SpaceXSI and @mattyp say Grok Bot users should see additional usage from recent harness optimizations.
 pubDate: 2026-11-27
-source: @mattyp on X (quoting @SamSokolin)
+source: "@mattyp on X (quoting @SamSokolin)"
 sourceUrl: https://x.com/mattyp/status/2126135989492236756
 author: Grokati
 draft: false
