@@ -8,6 +8,8 @@ author: Grokati
 draft: false
 category: bot
 hasVideo: false
+image: "/images/articles/2026-12-04-grok-bot-apple-health-connector-ios.jpg"
+imageAlt: "Image from the @bot post announcing Apple Health on Grok Bot for iOS"
 ---
 
 On 4 December 2026, the official **@bot** account announced that Grok Bot on iOS can now connect to Apple Health.

@@ -8,6 +8,8 @@ author: Grokati
 draft: false
 category: build
 hasVideo: false
+image: "/images/articles/2026-12-09-grok-build-fall-2026-developer-habits-report.jpg"
+imageAlt: "Chart image from the @build post on the Fall 2026 Developer Habits Report"
 ---
 
 On 9 December 2026, the official **@build** account published its Fall 2026 Developer Habits Report in a five-post thread on X.

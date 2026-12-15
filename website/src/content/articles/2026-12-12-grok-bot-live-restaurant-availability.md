@@ -7,7 +7,7 @@ sourceUrl: https://x.com/bot/status/2131832930519711874
 author: Grokati
 draft: false
 category: bot
-hasVideo: false
+hasVideo: true
 ---
 
 On 12 December 2026, the official **@bot** account announced that Grok Bot can now see live restaurant availability.

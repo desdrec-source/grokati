@@ -7,7 +7,7 @@ sourceUrl: https://x.com/bot/status/2131129663707898296
 author: Grokati
 draft: false
 category: bot
-hasVideo: false
+hasVideo: true
 ---
 
 On 10 December 2026, the official **@bot** account announced that Grok Bot is now on Apple Watch.

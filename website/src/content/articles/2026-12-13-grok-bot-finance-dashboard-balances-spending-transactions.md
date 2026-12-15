@@ -7,7 +7,7 @@ sourceUrl: https://x.com/bot/status/2132211481181856252
 author: Grokati
 draft: false
 category: bot
-hasVideo: false
+hasVideo: true
 ---
 
 On 13 December 2026, the official **@bot** account announced improvements to how Grok Bot works with your finances.
